@@ -89,7 +89,7 @@ def rows_to_dicts(
 
 
 def filter_records(records: list[dict[str, str]]) -> list[dict[str, str]]:
-    pattern = re.compile(r"(SPXW|CIFR) ")
+    pattern = re.compile(r"(SPXW|XSP|CIFR) ")
     filtered: list[dict[str, str]] = []
     for record in records:
         symbol = record.get("Symbol", "")
